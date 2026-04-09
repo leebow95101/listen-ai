@@ -10,17 +10,46 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --color-border: #d7deef;
+  --color-panel: #ffffff;
+  --color-panel-soft: #f6f8fc;
+  --color-primary: #3663f5;
+  --color-primary-soft: #e9efff;
+  --color-muted: #667085;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #f4f7fb;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(54, 99, 245, 0.18);
+}
+
+.transcript-scrollbar::-webkit-scrollbar,
+.note-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.transcript-scrollbar::-webkit-scrollbar-thumb,
+.note-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.45);
+  border-radius: 999px;
 }
